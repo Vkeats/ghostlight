@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Back soon — Ghostlight</title>
+    <meta name="robots" content="noindex">
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;700&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        .error-page {
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 24px;
+        }
+        .error-code {
+            font-family: var(--font-display);
+            font-size: 3rem;
+            font-weight: 700;
+            color: var(--ghost);
+            text-shadow: 0 0 20px var(--ghost-glow);
+            margin-bottom: 16px;
+        }
+        .error-message {
+            font-family: var(--font-mono);
+            font-size: 1rem;
+            color: var(--steel);
+            margin-bottom: 32px;
+        }
+        .error-link {
+            font-family: var(--font-mono);
+            font-size: 0.9rem;
+            color: var(--ghost);
+            text-decoration: none;
+        }
+        .error-link:hover {
+            text-shadow: 0 0 10px var(--ghost);
+        }
+    </style>
+</head>
+<body>
+    <main class="error-page">
+        <!-- Shown while app.ghostlight.tech is behind a Vercel Firewall redirect
+             during planned maintenance. Edit the second line for each window. -->
+        <div class="error-code">Back soon</div>
+        <p class="error-message">Ghostlight is down for planned maintenance.<br>
+            We're moving your data to servers in Canada and expect to be back within the hour.<br>
+            Nothing you've already submitted is affected.</p>
+        <a href="/" class="error-link">ghostlight.tech</a>
+    </main>
+</body>
+</html>
