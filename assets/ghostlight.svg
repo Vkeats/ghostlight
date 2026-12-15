@@ -1,0 +1,6 @@
+<svg width="32" height="32" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- The Ghostlight ghost, same path as the app's logo and favicon. The eyes are
+       cut out (evenodd) rather than painted, so they show the card behind them
+       in both the dark and the light theme. -->
+  <path fill="#ffaa00" fill-rule="evenodd" d="M16 4c-5.5 0-10 4.5-10 10v10c0 0 2-2 4-2s2 2 4 2 2-2 4-2 2 2 4 2 4 2 4 2V14c0-5.5-4.5-10-10-10z M10 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z M18 12a2 2 0 1 0 4 0a2 2 0 1 0 -4 0z"/>
+</svg>
